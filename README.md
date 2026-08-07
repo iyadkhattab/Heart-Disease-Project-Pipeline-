@@ -1,39 +1,34 @@
-
----
-
-# 2. Heart Disease Prediction
-
-For this one, I would make the README emphasize that you did **actual ML experimentation**, rather than making it look like a simple "I trained a model" project.
-
-```markdown
 # Heart Disease Prediction ❤️
 
-An end-to-end machine learning project that explores multiple approaches for predicting heart disease and estimating patient risk.
+An end-to-end machine learning project for predicting heart disease using multiple machine learning algorithms and probabilistic modeling techniques.
 
-The project covers data preprocessing, exploratory data analysis, feature selection, supervised learning, unsupervised learning, model evaluation, and probabilistic modeling using PyMC.
-
----
-
-# 📌 Overview
-
-Heart disease prediction is a classification problem where machine learning can be used to identify patterns within patient data and estimate the likelihood of cardiovascular disease.
-
-This project investigates several machine learning approaches and compares their usefulness for the prediction task.
-
-The workflow progresses from traditional machine learning models toward probabilistic modeling, providing both predictive outputs and uncertainty-aware risk estimation.
+The project covers the complete machine learning workflow, including data preprocessing, exploratory data analysis, feature selection, supervised learning, unsupervised learning, model evaluation, and Bayesian risk prediction using PyMC.
 
 ---
 
-# 🎯 Objectives
+## 📌 Overview
+
+Heart disease prediction is a classification problem where machine learning can be used to identify patterns in patient data and estimate the likelihood of cardiovascular disease.
+
+This project explores multiple machine learning approaches rather than relying on a single model.
+
+The workflow begins with data preprocessing and exploratory analysis, followed by feature selection and model development using several supervised and unsupervised algorithms.
+
+The project was later extended with a probabilistic risk prediction component using **PyMC and NUTS sampling**.
+
+---
+
+## 🎯 Objectives
 
 The main objectives of this project are to:
 
-- Prepare and clean a medical dataset
+- Prepare and clean a real-world medical dataset
 - Explore relationships between patient features
+- Perform exploratory data analysis
 - Select relevant features
 - Train multiple machine learning models
 - Compare different modeling approaches
-- Visualize important patterns in the data
+- Visualize patterns in the data
 - Investigate probabilistic risk prediction
 - Apply Bayesian inference using PyMC
 
@@ -54,7 +49,7 @@ The main objectives of this project are to:
                  Feature Selection
                          │
                          ▼
-                  Train / Test Data
+                Data Preparation
                          │
              ┌───────────┴───────────┐
              │                       │
@@ -82,4 +77,5 @@ Regression Forest
         NUTS Sampling
              │
              ▼
-      Risk Probability
+      Probabilistic Risk
+          Prediction
